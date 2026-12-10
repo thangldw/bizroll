@@ -6,7 +6,7 @@ Generated static files for the [BizRoll production website](https://thangldw.git
 
 > This is a deployment repository. Application source changes belong in [`thangldw/bizroll-game`](https://github.com/thangldw/bizroll-game).
 
-Current backend architecture: Cloudflare Workers + SQLite-backed Durable Objects (source version 2.1). The current Pages artifact is built from source 2.4.0 (`2c0128a`, frontend-only change; Worker unchanged). The last tagged source release is [v2.0.2](https://github.com/thangldw/bizroll-game/releases/tag/v2.0.2); a tag alone does not identify the current Pages artifact or Worker version. Use the source [Cloudflare runbook](https://github.com/thangldw/bizroll-game/blob/main/docs/cloudflare-operations.md) and record both deployments.
+Current backend architecture: Cloudflare Workers + SQLite-backed Durable Objects (source version 2.1). The current Pages artifact is built from source 2.5.0 (`8719930`, frontend-only change; Worker unchanged). The last tagged source release is [v2.0.2](https://github.com/thangldw/bizroll-game/releases/tag/v2.0.2); a tag alone does not identify the current Pages artifact or Worker version. Use the source [Cloudflare runbook](https://github.com/thangldw/bizroll-game/blob/main/docs/cloudflare-operations.md) and record both deployments.
 
 ---
 
