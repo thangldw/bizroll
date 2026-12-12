@@ -4,7 +4,7 @@ Generated static files for the BizRoll website, served by GitHub Pages at <https
 
 > This is a deployment repository. Application source, tests, the Cloudflare Worker and Durable Object code, and release tooling live in [`thangldw/bizroll-game`](https://github.com/thangldw/bizroll-game). Do not develop here.
 
-The current artifact is built from bizroll-game **2.7.0** (`8baea04`, a frontend-only change; the Worker is unchanged). Online play runs on Cloudflare Workers with SQLite-backed Durable Objects. A git tag in the source repository does not identify the deployed Pages artifact or Worker version, so record both for every release.
+The current artifact is built from bizroll-game **2.7.1** (`5d84d36`, a frontend-only change; the Worker is unchanged). Online play runs on Cloudflare Workers with SQLite-backed Durable Objects. A git tag in the source repository does not identify the deployed Pages artifact or Worker version, so record both for every release.
 
 ## Contents
 
