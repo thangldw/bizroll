@@ -4,7 +4,7 @@ Generated static files for the BizRoll website, served by GitHub Pages at <https
 
 > This is a deployment repository. Application source, tests, the Cloudflare Worker and Durable Object code, and release tooling live in [`thangldw/bizroll-game`](https://github.com/thangldw/bizroll-game). Do not develop here.
 
-The current artifact is built from bizroll-game **2.7.0** (`8baea04`, a frontend-only change; the Worker is unchanged). Online play runs on Cloudflare Workers with SQLite-backed Durable Objects. A git tag in the source repository does not identify the deployed Pages artifact or Worker version, so record both for every release.
+The current artifact is built from bizroll-game **2.7.0** (`8baea04`, a frontend-only change; the Worker is unchanged). Online play runs on Cloudflare Workers with SQLite-backed Durable Objects. A git tag in the source repository does not identify the deployed Pages artifact or Worker version, so record both for every release. Commits on `bizroll-game` `main` after `v2.7.0` are not deployed yet.
 
 ## Contents
 
@@ -16,6 +16,8 @@ The current artifact is built from bizroll-game **2.7.0** (`8baea04`, a frontend
 | `support/`, `support-tokens.css` | Images and styles for the voluntary support dialog | No |
 | `.nojekyll` | Disables Jekyll processing on GitHub Pages | No |
 | `README.md`, `.gitignore`, `LICENSE`, `NOTICE` | Repository documentation and metadata | Yes |
+
+`index.html` also loads `/js/analytics.js`, `/js/support-dialog.js` and `/css/support-dialog.css` from the root site ([`thangldw/thangldw.github.io`](https://github.com/thangldw/thangldw.github.io)); changes there affect BizRoll too.
 
 Hashed filenames change between releases. Never patch generated JavaScript or CSS directly: the change is lost on the next deployment and cannot be validated from source.
 
@@ -29,7 +31,7 @@ npm run release:check
 npm run release:sync -- /absolute/path/to/bizroll
 ```
 
-`release:sync` replaces the generated contents here with the validated `dist/` output and keeps `.git/`, `.gitignore` and this README. Then:
+`release:sync` only accepts an absolute path to a clean checkout of this repository (`origin` must be `thangldw/bizroll`). It replaces the generated contents with the validated `dist/` output, keeps `.git/`, `.gitignore`, `README.md`, `LICENSE` and `NOTICE`, and fails if the copied file set or hashes differ from `dist/`. Then:
 
 1. Review every addition, modification and deletion. Generated files must not include `.env` files, source maps, TypeScript source, database dumps or credentials.
 2. Commit with the source commit SHA in the message and push.
