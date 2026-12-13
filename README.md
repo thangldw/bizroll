@@ -17,6 +17,8 @@ The current artifact is built from bizroll-game **2.7.1** (`5d84d36`, a frontend
 | `.nojekyll` | Disables Jekyll processing on GitHub Pages | No |
 | `README.md`, `.gitignore`, `LICENSE`, `NOTICE` | Repository documentation and metadata | Yes |
 
+`index.html` also loads `/js/analytics.js`, `/js/support-dialog.js` and `/css/support-dialog.css` from the root site ([`thangldw/thangldw.github.io`](https://github.com/thangldw/thangldw.github.io)); changes there affect BizRoll too.
+
 Hashed filenames change between releases. Never patch generated JavaScript or CSS directly: the change is lost on the next deployment and cannot be validated from source.
 
 ## Release procedure
@@ -29,7 +31,7 @@ npm run release:check
 npm run release:sync -- /absolute/path/to/bizroll
 ```
 
-`release:sync` replaces the generated contents here with the validated `dist/` output and keeps `.git/`, `.gitignore` and this README. Then:
+`release:sync` only accepts an absolute path to a clean checkout of this repository (`origin` must be `thangldw/bizroll`). It replaces the generated contents with the validated `dist/` output, keeps `.git/`, `.gitignore`, `README.md`, `LICENSE` and `NOTICE`, and fails if the copied file set or hashes differ from `dist/`. Then:
 
 1. Review every addition, modification and deletion. Generated files must not include `.env` files, source maps, TypeScript source, database dumps or credentials.
 2. Commit with the source commit SHA in the message and push.
