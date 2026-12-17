@@ -1,0 +1,9 @@
+{
+  "app": "bizroll-game",
+  "version": "2.7.2",
+  "sourceCommit": "ce9f3d589413f060d1d3bf5acbeb0c1d75ec966e",
+  "sourceDirty": false,
+  "workerVersion": null,
+  "files": 93,
+  "manifestSha256": "2db082c48a8e40edce6f94e5ecdd87bf3d3ff68e4de45b7d2f83248201b6639c"
+}
