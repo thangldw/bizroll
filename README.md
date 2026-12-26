@@ -6,7 +6,7 @@ This is a deployment repository. Source code, tests, the Cloudflare Worker and r
 
 ## Current release
 
-[`release.json`](release.json) records what is deployed: bizroll-game **2.7.2**, source commit `ce9f3d5`, 93 files. Online play runs on the separate Cloudflare Worker `bizroll-api`, which is deployed from the source repository.
+[`release.json`](release.json) records what is deployed: bizroll-game **2.8.0**, source commit `ea231b5`, 96 files. Online play runs on the separate Cloudflare Worker `bizroll-api`, which is deployed from the source repository.
 
 ## Contents
 
