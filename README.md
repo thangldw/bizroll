@@ -1,37 +1,20 @@
-# BizRoll (production build)
+# BizRoll
 
-Generated static files for BizRoll, served by GitHub Pages at <https://thangldw.github.io/bizroll/>.
+A board game about building a city empire, for 2–4 players. Buy property, raise the rent, outbid your rivals and survive the crises.
 
-This is a deployment repository. Source code, tests, the Cloudflare Worker and release tooling live in [`thangldw/bizroll-game`](https://github.com/thangldw/bizroll-game). Do not edit files here by hand.
+**[Play in the browser](https://thangldw.github.io/bizroll/)**, alone against bots or online with friends. No account needed. In Vietnamese, English and Japanese, on desktop and phones.
 
-## Current release
+## About this repository
 
-[`release.json`](release.json) records what is deployed: bizroll-game **2.8.0**, source commit `ea231b5`, 96 files. Online play runs on the separate Cloudflare Worker `bizroll-api`, which is deployed from the source repository.
-
-## Contents
+It holds only the built files that GitHub Pages serves. They are generated from the source repository, `thangldw/bizroll-game` (private), so do not edit them by hand: the next release replaces them.
 
 | Path | Purpose |
 | --- | --- |
-| `index.html`, `assets/`, `favicon.svg` | App entry point and hashed JS, CSS, fonts and images |
-| `support/`, `support-tokens.css` | Support dialog images and styles |
-| `release.json` | Source version, commit and manifest hash |
-| `.nojekyll` | Disables Jekyll on GitHub Pages |
+| `index.html`, `assets/`, `favicon.svg` | The game |
+| `support/` | Images for the support dialog |
+| `release.json` | Deployed version, source commit and manifest hash |
 
-`index.html` also loads `/js/analytics.js`, `/js/support-dialog.js` and `/css/support-dialog.css` from [`thangldw.github.io`](https://github.com/thangldw/thangldw.github.io), so changes there affect BizRoll.
-
-## Updating
-
-From a clean checkout of `bizroll-game`:
-
-```sh
-npm ci
-npm run release:check
-npm run release:sync -- /absolute/path/to/bizroll
-```
-
-`release:sync` replaces the generated files with the validated build and keeps `README.md`, `LICENSE`, `NOTICE` and `.gitignore`. Review the diff (no `.env` files, source maps or secrets), commit with the source SHA in the message, push, then run `npm run test:e2e:prod` in the source repository.
-
-To roll back, restore the last good commit here and push. That does not roll back the Worker, so check frontend and Worker compatibility.
+Online rooms run on a separate Cloudflare Worker, released from the source repository. To roll back the page, restore an earlier commit here, after checking that it still works with the current Worker.
 
 ## License
 
