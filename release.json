@@ -1,9 +1,9 @@
 {
   "app": "bizroll-game",
-  "version": "3.0.2",
-  "sourceCommit": "79169a747373d77cc05bc4683129baf6165f3fac",
+  "version": "3.0.3",
+  "sourceCommit": "99c41f104298042feaa27eaa4df854b609efcc45",
   "sourceDirty": false,
   "workerVersion": "162cafbf-f898-4e0a-a46c-a7b14348396c",
   "files": 97,
-  "manifestSha256": "17351bbe43b5a7e290ab0eaac76493868058f943cbf7463ebfb25a5598b85f54"
+  "manifestSha256": "ff8682ed694c63ddca2d59c729635fc83a261345999b8f2ae45c086d19784829"
 }
